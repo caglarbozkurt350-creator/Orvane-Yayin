@@ -1,0 +1,6 @@
+{
+  "not": "Telefondaki Orvane bu dosyayı okur. runtime, çalışan uygulamanınkinden büyükse 'Yeni sürüm var · İndir' şeridi çıkar. Yerel modül eklenip yeni APK derlenince runtime'ı artır ve url'yi güncelle.",
+  "runtime": "5",
+  "surum": "0.9.1",
+  "url": "https://expo.dev/artifacts/eas/VFlYKC0S956gpRKpaJOhw4NJph8JlA7A5h0yTlmXhCc.apk"
+}
