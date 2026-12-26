@@ -2,9 +2,9 @@
  "aciklama": "Çağlar'ın denediği ve onayladığı sürüm. Ayarlar › Sorun giderme › 'Önceki onaylı sürüme dön' bunu gösterir. Kural: GitHub'da en yeni 2 sürüm + buradaki ilk (en yeni) onaylı sürüm kalır; yayın akışı gerisini siler. Yeni sürüm onaylanınca başa ekle, eskisini listeden çıkar.",
  "surumler": [
   {
-   "v": "0.9.155",
+   "v": "1.0.0",
    "tarih": "2026-12-26",
-   "not": "İmzalı geri dönüş sürümü"
+   "not": "Bilgisayarda ve telefonda denendi, sorunsuz"
   }
  ]
 }
